@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help | MarginSync</title>
+  <meta name="description" content="How to set up MarginSync, the Etsy profit add-on for Google Sheets: connect your shop, sync your orders and fees, and fix common problems.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="img/logo-120.png" alt="" width="36" height="36">MarginSync</a>
+      <nav><a href="./">Home</a><a href="pricing.html">Pricing</a><a href="#pro">Pro</a><a href="#problems">Problems</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap legal">
+    <h1>Help</h1>
+    <p class="updated">Last updated: December 20, 2026</p>
+
+    <p>MarginSync is a Google Sheets add-on that imports your Etsy orders and fees and shows your profit. If something here doesn't answer your question, email <a href="mailto:marginsync.app@gmail.com">marginsync.app@gmail.com</a> and we'll reply within two business days.</p>
+
+    <h2 id="getting-started">Getting started</h2>
+    <ol>
+      <li><strong>Open a spreadsheet.</strong> Use a new Google Sheet, or the one where you want your Etsy numbers.</li>
+      <li><strong>Open MarginSync.</strong> Go to <em>Extensions &gt; MarginSync</em>. The first time, Google asks you to allow the add-on. It only uses the spreadsheet you open it in.</li>
+      <li><strong>Connect your shop.</strong> Choose <em>MarginSync &gt; Connect Etsy shop</em> and click the link in the window that opens. Sign in on Etsy and approve read-only access, then close that tab.</li>
+      <li><strong>Sync.</strong> Choose <em>MarginSync &gt; Sync now</em>. The first sync imports your whole history, back to the day you opened your shop.</li>
+      <li><strong>Keep it up to date.</strong> Choose <em>MarginSync &gt; Turn on daily sync</em> and the sheet refreshes once a day, around 6:00 in the spreadsheet's time zone.</li>
+    </ol>
+    <p>Want to look around first? Choose <em>MarginSync &gt; Load sample data</em> to fill the sheet with an example shop. Your real data replaces it on the first sync.</p>
+
+    <h2 id="tabs">What each tab is for</h2>
+    <ul>
+      <li><strong>Start here</strong>: the three steps, when the last sync ran, and whether daily sync is on.</li>
+      <li><strong>Orders</strong>, <strong>Items</strong> and <strong>Fees</strong>: your raw Etsy data, one row per order, per item sold and per fee. Free.</li>
+      <li><strong>Check</strong>: compares your orders with the payments Etsy credited, month by month. Green means they match. Free.</li>
+      <li><strong>Product costs</strong> (Pro): type what each product or variation costs you. It's never overwritten by a sync.</li>
+      <li><strong>Other expenses</strong> (Pro): packaging, supplies, software and anything else not charged by Etsy. Never overwritten.</li>
+      <li><strong>Dashboard</strong> (Pro): profit, margin, fees and orders for any month, quarter or year, with a monthly goal and your top 5 products.</li>
+      <li><strong>Reports</strong> (Pro): the same numbers as tables by month, quarter and year, plus profit per product.</li>
+      <li><strong>Yearly tax summary</strong> (Pro): your yearly totals for your income tax return, with the matching US Schedule C line for US sellers. It organizes your numbers; it does not calculate the tax you owe and is not tax advice.</li>
+    </ul>
+
+    <h2 id="pro">MarginSync Pro</h2>
+    <p>Pro adds the Dashboard, Reports, Product costs, Other expenses and Yearly tax summary tabs. It's a one-time payment; see <a href="pricing.html">Pricing</a>.</p>
+    <ol>
+      <li><strong>Buy Pro</strong> on the <a href="pricing.html">Pricing</a> page and copy your license key from your Polar customer portal (sign in with the email you paid with and the code Polar emails you).</li>
+      <li>In your sheet, choose <em>MarginSync &gt; Activate Pro</em>, paste the key and click <em>OK</em>.</li>
+      <li>The Pro tabs appear. Type your costs in <em>Product costs</em> and the Dashboard shows your profit.</li>
+    </ol>
+    <p>One key works on up to 3 Google accounts. To move it to another account, choose <em>MarginSync &gt; Remove Pro from this account</em> in the old one first. Your costs and expenses stay in the sheet.</p>
+
+    <h2 id="faq">Questions</h2>
+    <dl class="faq">
+      <dt>Can MarginSync change anything in my Etsy shop?</dt>
+      <dd>No. It has read-only access. It never edits listings, changes prices or messages buyers.</dd>
+      <dt>Does it import my buyers' names or addresses?</dt>
+      <dd>No. Only order numbers, items, amounts, dates and fees.</dd>
+      <dt>Where is my data stored?</dt>
+      <dd>In your own spreadsheet. We have no servers that keep a copy. See the <a href="privacy.html">privacy policy</a>.</dd>
+      <dt>Can I use it with more than one shop?</dt>
+      <dd>Yes, with one spreadsheet per shop. Open MarginSync in a new sheet and connect the other shop there.</dd>
+      <dt>Which currency does it use?</dt>
+      <dd>Your shop's currency, as Etsy reports it. Orders paid in another currency are converted at the rate Etsy used.</dd>
+      <dt>Why don't my numbers match the Etsy dashboard exactly?</dt>
+      <dd>Etsy's stats count orders when they're placed, while fees and refunds can arrive days later. Each sync looks back 35 days to pick up late refunds and adjustments. The Check tab shows whether every month adds up.</dd>
+      <dt>How are refunds, shipping and fees split between products?</dt>
+      <dd>Etsy tells us which order a refund, shipping charge, coupon or processing fee belongs to, but not which item in the order. So MarginSync shares these between the items of the order by each item's price. For example, a 0.17 refund on an order with items of 0.20, 0.35 and 0.20 counts about 0.05, 0.08 and 0.05 against them. Fees Etsy ties to one item, like the transaction fee and the listing renewal after a sale, go to that item only. Order totals and the Check tab are exact; only the split per product is an estimate.</dd>
+      <dt>Can I add my own formulas or tabs?</dt>
+      <dd>Yes, in tabs MarginSync doesn't create. The Orders, Items, Fees, Reports and Dashboard tabs are rebuilt on each sync, so changes made there are lost.</dd>
+    </dl>
+
+    <h2 id="problems">Common problems</h2>
+    <dl class="faq">
+      <dt>I don't see the MarginSync menu.</dt>
+      <dd>Reload the spreadsheet page. If it's still missing, go to <em>Extensions &gt; MarginSync</em>. Make sure you're signed in to the same Google account that installed the add-on.</dd>
+      <dt>The sync says "Choose Sync now again to continue the history".</dt>
+      <dd>Google stops each run after a few minutes. Shops with a long history need more than one run for the first import. Choose <em>Sync now</em> again and it continues where it stopped.</dd>
+      <dt>The sync says "Etsy connection expired".</dt>
+      <dd>Choose <em>MarginSync &gt; Connect Etsy shop</em> and approve access on Etsy again. Your data, product costs and expenses are kept.</dd>
+      <dt>The sync says "Etsy API is busy".</dt>
+      <dd>Etsy limits how many requests each app can make. Wait a minute and choose <em>Sync now</em> again.</dd>
+      <dt>Daily sync didn't run.</dt>
+      <dd>Look at "Last sync" on the Start here tab. If it's old, choose <em>Turn off daily sync</em> and then <em>Turn on daily sync</em>. The person who turns it on must keep access to the spreadsheet.</dd>
+      <dt>A month on the Check tab isn't green.</dt>
+      <dd>Usually a refund or fee that arrived after the last sync. Choose <em>Sync now</em>. If it stays that way, choose <em>Import the whole history again</em>, and email us if it still doesn't match.</dd>
+      <dt>My license key isn't accepted.</dt>
+      <dd>Copy the whole key again, without spaces before or after it. If the message says the key is already used on 3 accounts, remove Pro from an account you no longer use (<em>MarginSync &gt; Remove Pro from this account</em>), or email us.</dd>
+      <dt>Pro turned off by itself.</dt>
+      <dd>MarginSync checks your key about once a day. If the key was refunded or disabled, Pro turns off; your data and costs stay in the sheet. If you think it's a mistake, email us with your order number.</dd>
+    </dl>
+
+    <h2 id="disconnect">Disconnect and remove</h2>
+    <ul>
+      <li>Choose <em>MarginSync &gt; Disconnect Etsy</em> to end the connection to your shop. You can also remove it on Etsy, in your account settings under Apps.</li>
+      <li>Remove the add-on in Google Sheets from <em>Extensions &gt; Add-ons &gt; Manage add-ons</em>.</li>
+      <li>Delete the spreadsheet, or the tabs MarginSync created, to delete the data it wrote.</li>
+    </ul>
+
+    <h2 id="contact">Contact</h2>
+    <p>Email <a href="mailto:marginsync.app@gmail.com">marginsync.app@gmail.com</a>. Tell us what you clicked and what message you saw. Please don't send screenshots with your buyers' details.</p>
+
+    <p>The term "Etsy" is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p><a href="./">Home</a><a href="pricing.html">Pricing</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></p>
+    </div>
+  </footer>
+</body>
+</html>

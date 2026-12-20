@@ -4,32 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MarginSync: Etsy profit in Google Sheets, updated automatically</title>
-  <meta name="description" content="A Google Sheets add-on for Etsy sellers. Connect your shop once and see every fee, your profit per product and your monthly totals, with no CSV downloads.">
+  <meta name="description" content="A Google Sheets add-on for Etsy sellers. Connect your shop once and see every fee, your profit per product and your monthly totals, with no CSV downloads. Free plan, Pro is a one-time payment.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="./">Margin<span>Sync</span></a>
+      <a class="brand" href="./"><img src="img/logo-120.png" alt="" width="36" height="36">MarginSync</a>
       <nav>
+        <a href="#features">Features</a>
         <a href="#how">How it works</a>
-        <a href="#faq">FAQ</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="help.html">Help</a>
+        <a class="nav-cta" href="pricing.html">Get Pro</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="wrap hero">
-      <span class="badge">Coming soon</span>
+      <span class="badge">Google Sheets add-on for Etsy sellers</span>
       <h1>Your Etsy profit in Google Sheets, updated automatically.</h1>
       <p class="lead">Stop downloading CSV files and pasting them into a template every month. Connect your shop once and your sheet fills itself: every Etsy fee itemized, profit per product, and monthly, quarterly and yearly totals.</p>
-      <a class="btn" href="mailto:marginsync.app@gmail.com?subject=MarginSync%20early%20access">Get early access</a>
-      <p class="note">Works in Google Sheets. Read-only access to your shop.</p>
+      <div class="actions">
+        <a class="btn" href="help.html#getting-started">Start free</a>
+        <a class="btn ghost" href="pricing.html">See Pro: $19, one time</a>
+      </div>
+      <p class="note">Free plan forever. Pro is a one-time payment, no subscription. Read-only access to your shop.</p>
+      <figure class="shot">
+        <img src="img/dashboard.webp" width="1600" height="1277" alt="The MarginSync Pro dashboard in Google Sheets: net sales, total costs, net profit and margin tiles, daily sales chart, where your net sales went, last 12 months and top 5 products.">
+        <figcaption>The Pro dashboard, shown with the add-on's sample shop.</figcaption>
+      </figure>
     </div>
 
-    <section>
+    <section id="features" class="alt">
       <div class="wrap">
         <h2>Built for the problems templates leave behind</h2>
+        <p class="section-lead">Spreadsheet templates make you import files by hand and break when Etsy changes a column. MarginSync reads your shop directly.</p>
         <div class="grid">
           <div class="card">
             <h3>No CSV, no copy-paste</h3>
@@ -41,7 +55,7 @@
           </div>
           <div class="card">
             <h3>Profit per product</h3>
-            <p>Enter each item's cost once and see which products actually make you money.</p>
+            <p>Enter each item's cost once, per variation if you like, and see which products actually make you money.</p>
           </div>
           <div class="card">
             <h3>Any country, any currency</h3>
@@ -51,13 +65,51 @@
       </div>
     </section>
 
-    <section id="how">
+    <section id="plans">
+      <div class="wrap">
+        <h2>Free to sync. Pro to see your profit.</h2>
+        <p class="section-lead">Your Etsy data is always free to import. Pro adds the pages that turn it into profit, for a single payment.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <div class="price">$0 <small>forever</small></div>
+            <p class="sub">Your Etsy data, organized in your sheet.</p>
+            <ul>
+              <li>Connect your Etsy shop (read-only)</li>
+              <li>Sync now, or automatically every day</li>
+              <li>Your whole history, back to the day you opened</li>
+              <li>Orders, Items and Fees tables</li>
+              <li>Check tab: orders match what Etsy paid you</li>
+            </ul>
+            <a class="btn ghost wide" href="help.html#getting-started">Start free</a>
+          </div>
+          <div class="plan pro">
+            <span class="tag">Recommended</span>
+            <h3>Pro</h3>
+            <div class="price">$19 <small>one time</small></div>
+            <p class="sub">Everything in Free, plus your real profit.</p>
+            <ul>
+              <li>Dashboard with charts and a monthly profit goal</li>
+              <li>Profit per product, after Etsy fees</li>
+              <li>Product costs, per listing or variation</li>
+              <li>Other expenses: packaging, supplies, software</li>
+              <li>Reports by month, quarter and year</li>
+              <li>Yearly tax summary for your tax return</li>
+            </ul>
+            <a class="btn wide" href="pricing.html">Get Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="alt">
       <div class="wrap">
         <h2>How it works</h2>
         <ol class="steps">
-          <li><strong>Install the add-on</strong> in Google Sheets from the Google Workspace Marketplace.</li>
+          <li><strong>Install the add-on</strong> in Google Sheets.</li>
           <li><strong>Connect your Etsy shop.</strong> You sign in on Etsy and approve read-only access. You never handle API keys.</li>
-          <li><strong>Open your dashboard.</strong> Your sales, fees and profit appear in your sheet and refresh on a schedule you choose.</li>
+          <li><strong>Sync.</strong> Your orders, items and fees appear in your sheet and refresh every day if you turn on daily sync.</li>
+          <li><strong>Want your profit?</strong> Buy Pro, paste your license key in <em>MarginSync &gt; Activate Pro</em>, and the Dashboard appears.</li>
         </ol>
       </div>
     </section>
@@ -66,15 +118,15 @@
       <div class="wrap">
         <h2>Your data stays yours</h2>
         <div class="grid">
-          <div class="card">
+          <div class="card mint">
             <h3>Read-only</h3>
             <p>The add-on reads your sales data. It never edits listings, changes prices or messages buyers.</p>
           </div>
-          <div class="card">
+          <div class="card mint">
             <h3>Stored in your sheet</h3>
             <p>Shop data goes straight into your own Google Sheet. We do not keep a copy on our servers.</p>
           </div>
-          <div class="card">
+          <div class="card mint">
             <h3>Disconnect anytime</h3>
             <p>Remove access from your Etsy account settings or uninstall the add-on, and the connection ends.</p>
           </div>
@@ -82,18 +134,20 @@
       </div>
     </section>
 
-    <section id="faq">
+    <section id="faq" class="alt">
       <div class="wrap">
         <h2>Questions</h2>
         <dl class="faq">
+          <dt>Is the free plan really free?</dt>
+          <dd>Yes, with no time limit. Connecting your shop, syncing and the Orders, Items, Fees and Check tabs are free for as long as you use them.</dd>
+          <dt>Is Pro a subscription?</dt>
+          <dd>No. You pay once and keep Pro, including future updates. See <a href="pricing.html">Pricing</a>.</dd>
           <dt>Is this an accounting service or tax advice?</dt>
           <dd>No. It organizes the numbers from your shop so you can see them clearly. Check with a tax professional before you file.</dd>
           <dt>Do I need Excel?</dt>
           <dd>No. It runs in Google Sheets, which is free with a Google account.</dd>
           <dt>Does it work with Printify or Printful?</dt>
-          <dd>Print-on-demand costs are on the roadmap. Tell us which provider you use when you ask for early access.</dd>
-          <dt>When can I use it?</dt>
-          <dd>We are in development. Ask for early access and we will email you when it is ready.</dd>
+          <dd>Not yet. For now you type your print-on-demand cost per product in Product costs. Tell us which provider you use and we'll prioritize it.</dd>
         </dl>
       </div>
     </section>
@@ -102,6 +156,8 @@
   <footer class="site">
     <div class="wrap">
       <p>
+        <a href="pricing.html">Pricing</a>
+        <a href="help.html">Help</a>
         <a href="privacy.html">Privacy policy</a>
         <a href="terms.html">Terms of service</a>
         <a href="mailto:marginsync.app@gmail.com">Contact</a>
